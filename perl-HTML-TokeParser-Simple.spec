@@ -7,13 +7,13 @@
 Summary:	HTML::TokeParser::Simple - easy to use HTML::TokeParser interface
 Summary(pl.UTF-8):	HTML::TokeParser::Simple - łatwy w użyciu interfejs do HTML::TokeParser
 Name:		perl-HTML-TokeParser-Simple
-Version:	3.15
-Release:	2
+Version:	3.16
+Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/HTML/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	2867824be9cbe3e86e94ca677d042ffe
+# Source0-md5:	c54b6d3a97a4d69959c912bc98c79a6e
 URL:		http://search.cpan.org/dist/HTML-TokeParser-Simple/
 BuildRequires:	perl-devel >= 1:5.8.0
 BuildRequires:	rpm-perlprov >= 4.1-13
